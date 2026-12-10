@@ -11,6 +11,30 @@
 
 ---
 
+## 💗 赞助商
+
+<details open>
+<summary>点击折叠</summary>
+
+<table>
+  <tr>
+    <td align="center" width="180">
+      <a href="https://www.runninghub.ai/call-api?source=github" target="_blank">
+        <img src="assets/runninghub/logo1.png" alt="RunningHub API" width="72" />
+        <br />
+        <strong>RunningHub API</strong>
+      </a>
+    </td>
+    <td>
+      感谢 <strong>RunningHub</strong> 赞助了本项目！RunningHub API 单一接口直连 <strong>400+ 主流大模型</strong>（Seedance、Kling、MiniMax、Nano Banana、Veo 等，8000+ 版本任选），支持 LLM、多模态、工作流及 AI 应用一站式接入。Seedance 满血版 API 接入全网骨折价，在线工具低至 <strong>0.21 元/秒</strong>，节省 <strong>60%-80%</strong> 成本！超稳定高并发、随用随充按需弹性付费，支持无限画布、ComfyUI、Agent 等在线工具从剧本到成片全链路制作，获数千家企业信赖与 500 万 C 端月活验证。通过<a href="https://www.runninghub.ai/call-api?source=github" target="_blank">此链接</a>即可免费测试 API，折扣获取与免费测试联系：<code>zhenyuedong@haima.me</code>。
+    </td>
+  </tr>
+</table>
+
+</details>
+
+---
+
 ## 项目介绍
 
 Instructional Animation 是一个专业的 AI 驱动教育动画生成器，基于大语言模型自动创建视觉精美且交互性强的 HTML5 动画，支持导出为 MP4 视频和 GIF 格式。适用于教育、知识分享、演示文稿制作和在线课程等场景。
